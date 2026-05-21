@@ -2,51 +2,67 @@ import {
   collection,
   addDoc,
   getDocs,
-  query,
-  where
+  updateDoc,
+  deleteDoc,
+  doc
 } from "firebase/firestore"
 
 import { db } from "../firebase"
 
+// SAVE TASK
 export async function saveTask(task) {
 
-  try {
-
-    await addDoc(
-      collection(db, "tasks"),
-      task
-    )
-
-  } catch (error) {
-
-    console.log(error)
-  }
+  await addDoc(
+    collection(db, "tasks"),
+    task
+  )
 }
 
+// FETCH TASKS
 export async function fetchTasks(userId) {
 
-  try {
-
-    const q = query(
-      collection(db, "tasks"),
-      where("userId", "==", userId)
+  const querySnapshot =
+    await getDocs(
+      collection(db, "tasks")
     )
 
-    const querySnapshot =
-      await getDocs(q)
+  const tasks = []
 
-    const tasks =
-      querySnapshot.docs.map((doc) => ({
-        id: doc.id,
-        ...doc.data()
-      }))
+  querySnapshot.forEach((docItem) => {
 
-    return tasks
+    const data = docItem.data()
 
-  } catch (error) {
+    if (data.userId === userId) {
 
-    console.log(error)
+      tasks.push({
+        id: docItem.id,
+        ...data
+      })
+    }
+  })
 
-    return []
-  }
+  return tasks
+}
+
+// UPDATE TASK
+export async function updateTask(
+  id,
+  updatedData
+) {
+
+  const taskRef =
+    doc(db, "tasks", id)
+
+  await updateDoc(
+    taskRef,
+    updatedData
+  )
+}
+
+// DELETE TASK
+export async function removeTask(id) {
+
+  await deleteDoc(
+    doc(db, "tasks", id)
+  )
 }

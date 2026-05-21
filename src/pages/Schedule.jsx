@@ -3,7 +3,9 @@ from "react"
 
 import {
   saveTask,
-  fetchTasks
+  fetchTasks,
+  updateTask,
+  removeTask
 } from "../services/taskService"
 
 import { useAuth }
@@ -70,34 +72,32 @@ function Schedule() {
   }
 
   // Toggle Complete
-  const toggleTask = (id) => {
+  const toggleTask = async (id) => {
 
-    const updatedTasks =
-      tasks.map((t) =>
+  const selectedTask =
+    tasks.find((t) => t.id === id)
 
-        t.id === id
-          ? {
-              ...t,
-              completed:
-                !t.completed
-            }
-          : t
-      )
+  await updateTask(id, {
+    completed:
+      !selectedTask.completed
+  })
 
-    setTasks(updatedTasks)
-  }
+  const updatedTasks =
+    await fetchTasks(user.uid)
+
+  setTasks(updatedTasks)
+}
 
   // Delete Task
-  const deleteTask = (id) => {
+  const deleteTask = async (id) => {
 
-    const filteredTasks =
-      tasks.filter(
-        (t) => t.id !== id
-      )
+  await removeTask(id)
 
-    setTasks(filteredTasks)
-  }
+  const updatedTasks =
+    await fetchTasks(user.uid)
 
+  setTasks(updatedTasks)
+}
   // Progress
   const completedTasks =
     tasks.filter(
