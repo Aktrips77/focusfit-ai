@@ -14,3 +14,127 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+# 🚀 FocusFit — AI Powered Fitness Productivity Platform
+
+FocusFit is a full-stack AI-powered fitness and productivity web application designed to help users manage workouts, tasks, and productivity in one place.
+
+This project was built to solve a real personal problem:
+balancing fitness, coding, academics, and productivity using scattered tools.
+
+Instead of using multiple apps, FocusFit combines:
+- AI workout generation
+- productivity tracking
+- schedule management
+- dashboard analytics
+
+into one clean platform.
+
+---
+
+# 🌟 Features
+
+✅ Firebase Authentication  
+✅ Protected Routes  
+✅ AI Workout Recommendations  
+✅ Productivity Dashboard  
+✅ Task & Schedule Tracking  
+✅ Cloud Firestore Database  
+✅ Real-time Sync  
+✅ Responsive Modern UI  
+✅ Live Deployment on Vercel
+
+---
+
+# 🛠️ Tech Stack
+
+- React.js
+- Vite
+- Tailwind CSS
+- Firebase Authentication
+- Cloud Firestore
+- OpenRouter AI API
+- Vercel
+
+---
+
+# 📸 Screenshots
+
+## Dashboard
+(Add Screenshot Here)
+
+## Workout AI
+(Add Screenshot Here)
+
+## Schedule Tracker
+(Add Screenshot Here)
+
+---
+
+# 🚀 Live Demo
+
+https://focusfit-ai.vercel.app
+
+---
+
+# 📂 GitHub Repository
+
+https://github.com/Aktrips77/focusfit-ai
+
+---
+
+# ⚡ Installation
+
+```bash
+git clone https://github.com/Aktrips77/focusfit-ai.git
+```
+
+```bash
+cd focusfit-ai
+```
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+---
+
+# 🔐 Environment Variables
+
+Create a `.env` file and add:
+
+```env
+VITE_OPENROUTER_API_KEY=your_api_key
+```
+
+---
+
+# 📈 What I Learned
+
+- Real-world AI API integration
+- Firebase Authentication
+- Firestore database architecture
+- State management
+- Deployment workflows
+- Production-ready frontend structure
+
+---
+
+# 💡 Future Improvements
+
+- Mobile optimization
+- AI calorie planner
+- Fitness streak system
+- Advanced analytics
+- Theme customization
+
+---
+
+# 👨‍💻 Developer
+
+Built with focus, curiosity, and problem-solving mindset.
