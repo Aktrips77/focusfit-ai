@@ -62,13 +62,16 @@ into one clean platform.
 # 📸 Screenshots
 
 ## Dashboard
-(Add Screenshot Here)
+<img width="1917" height="1022" alt="Screenshot 2026-05-25 144814" src="https://github.com/user-attachments/assets/3e2ea198-2bdf-48b3-beaa-113bb7f9df90" />
+
 
 ## Workout AI
-(Add Screenshot Here)
+
+<img width="1919" height="1009" alt="Screenshot 2026-05-25 144850" src="https://github.com/user-attachments/assets/7ec905b1-903f-40f2-868f-b5acdf47bea2" />
+
 
 ## Schedule Tracker
-(Add Screenshot Here)
+<img width="1915" height="994" alt="Screenshot 2026-05-25 144905" src="https://github.com/user-attachments/assets/96bc6ec1-8daf-4865-85fc-357abab64a4c" />
 
 ---
 
